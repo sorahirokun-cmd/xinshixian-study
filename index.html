@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173c36">
+  <title>新视线 · 听读</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4.5 14v-2a7.5 7.5 0 0115 0v2M4.5 13.5a2 2 0 012-2H8v6H6.5a2 2 0 01-2-2zM19.5 13.5a2 2 0 00-2-2H16v6h1.5a2 2 0 002-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3M8.5 21h7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5c3-1 5.5-.5 8 1.3 2.5-1.8 5-2.3 8-1.3V19c-3-1-5.5-.5-8 1.2-2.5-1.7-5-2.2-8-1.2zM12 6.8V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7h3.5c4.5 0 4.5 10 9 10H20M17 14l3 3-3 3M4 17h3.5c1.5 0 2.6-1 3.7-2.3M14 8.8c.8-.8 1.6-1.8 2.5-1.8H20M17 4l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5l-8 8M11 7H6.5A1.5 1.5 0 005 8.5v9A1.5 1.5 0 006.5 19h9a1.5 1.5 0 001.5-1.5V13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v10M8 10l4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V6M8 10l4-4 4 4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.8l1.7 5.4 5.5 1.8-5.5 1.8L12 17.2l-1.7-5.4L4.8 10l5.5-1.8zM19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z" fill="currentColor"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" data-nav="home" aria-label="回到书架">
+        <span class="brand-mark">YUBO<span>/</span>新视线</span>
+        <span class="brand-sub">NUOVO PROGETTO · ASCOLTO &amp; LETTURA</span>
+      </button>
+      <nav class="main-nav" aria-label="主要页面">
+        <button class="nav-btn" data-nav="home">书架</button>
+        <button class="nav-btn" data-nav="stories">11 篇故事</button>
+        <button class="nav-btn" data-nav="index">音轨对照</button>
+      </nav>
+      <div class="header-right">
+        <button class="header-progress lang-toggle" type="button" data-action="toggle-zh" aria-pressed="true">中文：开</button>
+        <button class="header-progress" data-nav="home" aria-label="已读进度">已读 <span id="headerDone">0</span></button>
+        <button class="round-btn" id="openHow" aria-label="使用说明与来源" title="使用说明与来源">?</button>
+      </div>
+    </div>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>YUBO / 新视线</strong><span>三册学生用书 + Undici racconti · 个人听读库</span></div>
+      <div class="footer-links"><span>官方音频按书末音轨索引匹配</span><span>扫描文本自动识别，以纸质书为准</span></div>
+    </div>
+  </footer>
+
+  <dialog class="how-dialog" id="howDialog" aria-labelledby="howTitle">
+    <div class="dialog-head">
+      <div><div class="eyebrow dark">COME FUNZIONA</div><h2 id="howTitle">音频、课文、故事，在同一个页面。</h2></div>
+      <button class="round-btn dark-btn" data-close-dialog aria-label="关闭说明"><svg class="icon"><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="dialog-body">
+      <div class="how-grid">
+        <section><h3>这里有什么</h3><p><strong>新视线 1 / 2 / 3</strong> 学生用书的官方音频，一共 <strong>140 条</strong>音轨，按书后“Indice dei CD audio”逐条对应。每条都带全文、时长、书内代码和原文件名。</p><p>另有 <strong>Undici racconti</strong> 11 篇故事：原书没有配套音频，这里用系统意大利语语音朗读，并在页面里标明“合成语音”。</p></section>
+        <section><h3>怎么用</h3><p>进“书架”选一册 → 点一篇课文 → 点大播放键。读书时，点任意一句会从那句开始播；当前句会高亮。</p><p>列表右边的小播放键会打开该篇并自动开始。想背课文，可以点“遮住原文”。每篇正文右上角有<strong>“中文：开 / 关”</strong>：关掉后整站只剩意大利语，浏览器会一直记住。</p><p><strong>远程公开链接：</strong><a href="https://sorahirokun-cmd.github.io/xinshixian-study/" target="_blank" rel="noopener">https://sorahirokun-cmd.github.io/xinshixian-study/</a>。手机、电脑、发给别人都能打开；不用同一个 Wi-Fi，不用装其他 App，Mac 也不用开着。手机和电脑的“已读”各自保存。</p></section>
+        <section><h3>“主课文”和全部音轨</h3><p>默认只显示每个单元带耳机标记的<strong>主课文 / 对话</strong>（共 82 条）。书末索引里还有热身音轨和练习册音轨，共 58 条；点“全部官方音轨”就能看到，不会和主课文混在一起。</p><p>每册还能按内容形式再筛：<strong>对话、采访、短文 / 广播、听力练习、发音 / 词汇、歌曲、广告</strong>。每一条音轨旁边也有对应的小标签。</p><p>对话 = 两人或几个人的日常口语；采访 = 主持人提问、嘉宾回答；短文 / 广播 = 成段叙述、报道或讲座；听力练习 = 几条短句、判断、配对或听写；发音 / 词汇 = 字母、单词跟读；歌曲、广告单独列出。分类是我按转写内容做的，不是出版社官方分类。</p></section>
+        <section><h3>关于文字</h3><p>文字来自自动听写（Whisper）与 OCR，少量标点或同音词可能有误。听读以音频和原书为准。<strong>故事书文字是 OCR 提取</strong>，个别词也可能识别错。中文为重新整理的口语化参考译文，力求自然；不是出版社官方译文。</p><p>第一版有些音轨因为静音过滤漏字（例如有背景音乐的段落）。现已对 27 条低覆盖音轨重新听写、补回文字；仍有少量自动识别误差。</p></section>
+      </div>
+      <div class="dialog-backup">
+        <h3>进度与来源</h3>
+        <p class="small">“已读”只存在这个浏览器里。点一篇正文后可标记已读；不用登录，不上传。下面的文件可以核对音频映射。</p>
+        <div class="dialog-actions">
+          <button class="btn ghost small-btn" id="exportProgress"><svg class="icon"><use href="#i-download"></use></svg>备份进度</button>
+          <button class="btn ghost small-btn" id="importProgressBtn"><svg class="icon"><use href="#i-upload"></use></svg>恢复进度</button>
+          <a class="btn ghost small-btn" href="assets/audio_mapping.csv" download>下载音轨对照 CSV</a>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+        </div>
+      </div>
+      <div class="dialog-foot"><p class="tiny">来源：《新视线意大利语》学生用书扫描 PDF、官方 MP3 与 Undici racconti PDF。仅供个人学习使用；音频和文本版权归原出版方。</p></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
